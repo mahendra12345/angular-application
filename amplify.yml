@@ -11,7 +11,7 @@ frontend:
         - npm run build
 
   artifacts:
-    baseDirectory: dist/FirstAngularApp/browser
+    baseDirectory: dist/FirstAngularApp/browser/index.html
     files:
       - '**/*'
 
